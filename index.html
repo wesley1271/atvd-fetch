@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page - Contato JS e PHP</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>Integração Frontend & Backend</h1>
+        </nav>
+    </header>
+
+    <main class="hero">
+        <h2>Fale Conosco</h2>
+        
+        <form id="formulario-contato">
+            
+            <div class="campo">
+                <label for="nome">Nome Completo (Obrigatório):</label>
+                <input type="text" id="nome" name="nome">
+                <p class="mensagem-erro" id="erro-nome"></p> 
+            </div>
+
+            <div class="campo">
+                <label for="email">E-mail (Obrigatório):</label>
+                <input type="email" id="email" name="email">
+                 <p class="mensagem-erro" id="erro-email"></p> 
+            </div>
+
+            <div class="campo">
+                <label for="mensagem-input">Mensagem (Obrigatório):</label>
+                <textarea id="mensagem-input" name="mensagem"></textarea>
+                <p class="mensagem-erro" id="erro-mensagem"></p> 
+            </div>
+
+            <button type="submit" id="botao-enviar">Enviar Contato</button>
+            
+            <p id="feedback-geral"></p>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025/10/29 Aula Integração Frontend & Backend</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
